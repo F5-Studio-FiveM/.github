@@ -10,14 +10,13 @@
 
 <br>
 
-<a href="https://f5stud.io" target="_blank"><img src="https://img.shields.io/badge/Store-f5stud.io-181825?style=for-the-badge&logo=shopify&logoColor=b4befe" alt="Store" /></a>
+<a href="https://f5stud.io" target="_blank"><img src="https://shieldcn.dev/badge/Store-f5stud.io-b4befe.svg?logo=shopify" alt="Store" /></a>
 &nbsp;&nbsp;
-<a href="https://docs.f5stud.io" target="_blank"><img src="https://img.shields.io/badge/Docs-docs.f5stud.io-1e1e2e?style=for-the-badge&logo=readthedocs&logoColor=b4befe" alt="Docs" /></a>
+<a href="https://docs.f5stud.io" target="_blank"><img src="https://shieldcn.dev/badge/Docs-docs.f5stud.io-89b4fa.svg?logo=readthedocs" alt="Docs" /></a>
 &nbsp;&nbsp;
-<a href="https://www.youtube.com/@F5StudioFiveM" target="_blank"><img src="https://img.shields.io/badge/YouTube-F5Studio-181825?style=for-the-badge&logo=youtube&logoColor=f38ba8" alt="YouTube"
-/></a>
+<a href="https://www.youtube.com/@F5StudioFiveM" target="_blank"><img src="https://shieldcn.dev/badge/YouTube-F5Studio-f38ba8.svg?logo=youtube" alt="YouTube" /></a>
 &nbsp;&nbsp;
-<a href="https://discord.f5stud.io" target="_blank"><img src="https://img.shields.io/badge/Discord-Community-1e1e2e?style=for-the-badge&logo=discord&logoColor=89b4fa" alt="Discord" /></a>
+<a href="https://discord.f5stud.io" target="_blank"><img src="https://shieldcn.dev/badge/Discord-Community-cba6f7.svg?logo=discord" alt="Discord" /></a>
 
 </div>
 
@@ -33,6 +32,19 @@ further development.
 
 Everything runs on ESX, QBCore and QBox Core. Auto framework detection, you drop it on the server and it just works.
 
+<br>
+
+<div align="center">
+
+<a href="https://github.com/F5-Studio-FiveM" target="_blank">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=F5-Studio-FiveM&show_icons=true&title_color=b4befe&text_color=cdd6f4&bg_color=11111b&hide_border=true&icon_color=89b4fa&border_color=181825" />
+    <img src="https://github-readme-stats.vercel.app/api?username=F5-Studio-FiveM&show_icons=true&title_color=b4befe&text_color=cdd6f4&bg_color=11111b&hide_border=true&icon_color=89b4fa&border_color=181825" />
+  </picture>
+</a>
+
+</div>
+
 ---
 
 <div align="center">
@@ -45,17 +57,17 @@ Everything runs on ESX, QBCore and QBox Core. Auto framework detection, you drop
 
 <br><br>
 
-![FiveM](https://img.shields.io/badge/FiveM-Native_API-181825?style=flat-square&logoColor=white)
+<img src="https://shieldcn.dev/badge/FiveM-Native_API-181825.svg?variant=outline" />
 &nbsp;
-![ESX](https://img.shields.io/badge/ESX-Framework-1e1e2e?style=flat-square&logoColor=white)
+<img src="https://shieldcn.dev/badge/ESX-Framework-1e1e2e.svg?variant=outline" />
 &nbsp;
-![QBCore](https://img.shields.io/badge/QBCore-Framework-181825?style=flat-square&logoColor=white)
+<img src="https://shieldcn.dev/badge/QBCore-Framework-181825.svg?variant=outline" />
 &nbsp;
-![QBox](https://img.shields.io/badge/QBox-Framework-1e1e2e?style=flat-square&logoColor=white)
+<img src="https://shieldcn.dev/badge/QBox-Framework-1e1e2e.svg?variant=outline" />
 &nbsp;
-![ox_lib](https://img.shields.io/badge/ox__lib-Integration-181825?style=flat-square&logoColor=white)
+<img src="https://shieldcn.dev/badge/ox__lib-Integration-181825.svg?variant=outline" />
 &nbsp;
-![CFX](https://img.shields.io/badge/CFX-Platform-1e1e2e?style=flat-square&logoColor=white)
+<img src="https://shieldcn.dev/badge/CFX-Platform-1e1e2e.svg?variant=outline" />
 
 </div>
 
@@ -67,13 +79,15 @@ Everything runs on ESX, QBCore and QBox Core. Auto framework detection, you drop
 
 <br>
 
-[![f5_redeemcode](https://img.shields.io/github/stars/F5-Studio-FiveM/f5_redeemcode?style=for-the-badge&logo=github&logoColor=b4befe&label=f5_redeemcode&labelColor=11111b&color=181825)](https://github.com/F5-Studio-FiveM/f5_redeemcode)
-&nbsp;
-[![f5_safezones](https://img.shields.io/github/stars/F5-Studio-FiveM/f5_safezones?style=for-the-badge&logo=github&logoColor=b4befe&label=f5_safezones&labelColor=11111b&color=181825)](https://github.com/F5-Studio-FiveM/f5_safezones)
-&nbsp;
-[![f5_boost](https://img.shields.io/github/stars/F5-Studio-FiveM/f5_boost?style=for-the-badge&logo=github&logoColor=b4befe&label=f5_boost&labelColor=11111b&color=181825)](https://github.com/F5-Studio-FiveM/f5_boost)
-&nbsp;
-[![f5_board_calibrate](https://img.shields.io/github/stars/F5-Studio-FiveM/f5_board_calibrate?style=for-the-badge&logo=github&logoColor=b4befe&label=f5_board_calibrate&labelColor=11111b&color=181825)](https://github.com/F5-Studio-FiveM/f5_board_calibrate)
+<a href="https://github.com/F5-Studio-FiveM/f5_redeemcode" target="_blank"><img src="https://img.shields.io/github/stars/F5-Studio-FiveM/f5_redeemcode?style=for-the-badge&logo=github&logoColor=b4befe&label=f5_redeemcode&labelColor=11111b&color=181825" alt="f5_redeemcode" /></a>
+&nbsp;&nbsp;
+<a href="https://github.com/F5-Studio-FiveM/f5_boost" target="_blank"><img src="https://img.shields.io/github/stars/F5-Studio-FiveM/f5_boost?style=for-the-badge&logo=github&logoColor=cba6f7&label=f5_boost&labelColor=11111b&color=181825" alt="f5_boost" /></a>
+&nbsp;&nbsp;
+<a href="https://github.com/F5-Studio-FiveM/f5_safezones" target="_blank"><img src="https://img.shields.io/github/stars/F5-Studio-FiveM/f5_safezones?style=for-the-badge&logo=github&logoColor=89b4fa&label=f5_safezones&labelColor=11111b&color=1e1e2e" alt="f5_safezones" /></a>
+
+<br><br>
+
+<a href="https://github.com/F5-Studio-FiveM/f5_board_calibrate" target="_blank"><img src="https://img.shields.io/github/stars/F5-Studio-FiveM/f5_board_calibrate?style=for-the-badge&logo=github&logoColor=fab387&label=f5_board_calibrate&labelColor=11111b&color=1e1e2e" alt="f5_board_calibrate" /></a>
 
 </div>
 
@@ -87,13 +101,11 @@ If you're looking for scripts that just work and someone actually stands behind 
 
 <br>
 
-<a href="https://f5stud.io" target="_blank"><img src="https://img.shields.io/badge/Store-f5stud.io-b4befe?style=for-the-badge&logo=shopify&logoColor=white&labelColor=181825" alt="Store" /></a>
+<a href="https://f5stud.io" target="_blank"><img src="https://shieldcn.dev/badge/Store-f5stud.io-b4befe.svg?logo=shopify" alt="Store" /></a>
 &nbsp;&nbsp;
-<a href="https://docs.f5stud.io" target="_blank"><img src="https://img.shields.io/badge/Documentation-docs.f5stud.io-89b4fa?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=1e1e2e"
-alt="Docs" /></a>
+<a href="https://docs.f5stud.io" target="_blank"><img src="https://shieldcn.dev/badge/Docs-docs.f5stud.io-89b4fa.svg?logo=readthedocs" alt="Docs" /></a>
 &nbsp;&nbsp;
-<a href="https://discord.f5stud.io" target="_blank"><img src="https://img.shields.io/badge/Discord-discord.f5stud.io-cba6f7?style=for-the-badge&logo=discord&logoColor=white&labelColor=181825"
-alt="Discord" /></a>
+<a href="https://discord.f5stud.io" target="_blank"><img src="https://shieldcn.dev/badge/Discord-discord.f5stud.io-cba6f7.svg?logo=discord" alt="Discord" /></a>
 
 <br>
 
