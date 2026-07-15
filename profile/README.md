@@ -57,17 +57,17 @@ Everything runs on ESX, QBCore and QBox Core. Auto framework detection, you drop
 
 <br><br>
 
-<img src="https://shieldcn.dev/badge/FiveM-Native_API-181825.svg?variant=outline" />
+<img src="https://shieldcn.dev/badge/FiveM-Native_API-181825.svg" />
 &nbsp;
-<img src="https://shieldcn.dev/badge/ESX-Framework-1e1e2e.svg?variant=outline" />
+<img src="https://shieldcn.dev/badge/ESX-Framework-1e1e2e.svg" />
 &nbsp;
-<img src="https://shieldcn.dev/badge/QBCore-Framework-181825.svg?variant=outline" />
+<img src="https://shieldcn.dev/badge/QBCore-Framework-181825.svg" />
 &nbsp;
-<img src="https://shieldcn.dev/badge/QBox-Framework-1e1e2e.svg?variant=outline" />
+<img src="https://shieldcn.dev/badge/QBox-Framework-1e1e2e.svg" />
 &nbsp;
-<img src="https://shieldcn.dev/badge/ox__lib-Integration-181825.svg?variant=outline" />
+<img src="https://shieldcn.dev/badge/ox__lib-Integration-181825.svg" />
 &nbsp;
-<img src="https://shieldcn.dev/badge/CFX-Platform-1e1e2e.svg?variant=outline" />
+<img src="https://shieldcn.dev/badge/CFX-Platform-1e1e2e.svg" />
 
 </div>
 
