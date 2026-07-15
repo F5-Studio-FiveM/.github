@@ -67,7 +67,7 @@ Everything runs on ESX, QBCore and QBox Core. Auto framework detection, you drop
 
 <br>
 
-[![f5_redeemcode](https://img.shields.io/github/stars/F5-Studio-FiveM/f5_redeemcode?style=for-the-badge&logo=github&logoColor=b4befe&label=f5_safezones&labelColor=11111b&color=181825)](https://github.com/F5-Studio-FiveM/f5_redeemcode)
+[![f5_redeemcode](https://img.shields.io/github/stars/F5-Studio-FiveM/f5_redeemcode?style=for-the-badge&logo=github&logoColor=b4befe&label=f5_redeemcode&labelColor=11111b&color=181825)](https://github.com/F5-Studio-FiveM/f5_redeemcode)
 &nbsp;
 [![f5_safezones](https://img.shields.io/github/stars/F5-Studio-FiveM/f5_safezones?style=for-the-badge&logo=github&logoColor=b4befe&label=f5_safezones&labelColor=11111b&color=181825)](https://github.com/F5-Studio-FiveM/f5_safezones)
 &nbsp;
