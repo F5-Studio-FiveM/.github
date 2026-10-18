@@ -40,10 +40,6 @@ Everything runs on ESX, QBCore and QBox Core. Auto framework detection, you drop
   <img src="https://img.shields.io/github/stars/F5-Studio-FiveM?style=for-the-badge&logo=github&logoColor=cdd6f4&label=Total%20Stars&labelColor=11111b&color=b4befe" alt="Total GitHub Stars" />
 </a>
 &nbsp;&nbsp;
-<a href="https://github.com/orgs/F5-Studio-FiveM/repositories" target="_blank">
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Forgs%2FF5-Studio-FiveM&query=%24.public_repos&label=Public%20Repos&style=for-the-badge&logo=github&logoColor=cdd6f4&labelColor=11111b&color=89b4fa" alt="Public Repositories" />
-</a>
-
 </div>
 
 
