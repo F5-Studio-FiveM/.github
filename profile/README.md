@@ -77,6 +77,8 @@ Everything runs on ESX, QBCore and QBox Core. Auto framework detection, you drop
 
 <br>
 
+<a href="https://github.com/F5-Studio-FiveM/f5_pausemenu" target="_blank"><img src="https://img.shields.io/github/stars/F5-Studio-FiveM/f5_pausemenu?style=for-the-badge&logo=github&logoColor=f5c2e7&label=f5_pausemenu&labelColor=11111b&color=181825" alt="f5_pausemenu" /></a>
+&nbsp;&nbsp;
 <a href="https://github.com/F5-Studio-FiveM/GTA-VI-HUD-FIVEM" target="_blank"><img src="https://img.shields.io/github/stars/F5-Studio-FiveM/GTA-VI-HUD-FIVEM?style=for-the-badge&logo=github&logoColor=f5c2e7&label=GTA-VI-HUD&labelColor=11111b&color=181825" alt="GTA-VI-HUD-FIVEM" /></a>
 &nbsp;&nbsp;
 <a href="https://github.com/F5-Studio-FiveM/f5_redeemcode" target="_blank"><img src="https://img.shields.io/github/stars/F5-Studio-FiveM/f5_redeemcode?style=for-the-badge&logo=github&logoColor=b4befe&label=f5_redeemcode&labelColor=11111b&color=181825" alt="f5_redeemcode" /></a>
